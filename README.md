@@ -1,0 +1,2 @@
+# Cronos
+Jogo em desenvolvimento
